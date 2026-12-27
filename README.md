@@ -63,29 +63,29 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/title-latest-light.svg">
   <img src="./assets/title-latest-dark.svg" alt="/002 Latest projects. Newest original repositories, refreshed nightly." width="100%">
 </picture>
-<a href="https://github.com/Osyna/OpenInstaLink"><picture>
+<a href="https://github.com/Osyna/omp-oauth-client"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/recent-1-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="./assets/recent-1-mobile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/recent-1-light.svg">
-  <img src="./assets/recent-1-dark.svg" alt="OpenInstaLink. Created 2026-11-02. Rust. 0 stars." width="100%">
+  <img src="./assets/recent-1-dark.svg" alt="omp-oauth-client. Public OAuth client metadata for omp MCP sign-in (no secrets) Created 2026-12-26. . 0 stars." width="100%">
 </picture></a>
-<a href="https://github.com/Osyna/Overglass"><picture>
+<a href="https://github.com/Osyna/OpenInstaLink"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/recent-2-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="./assets/recent-2-mobile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/recent-2-light.svg">
-  <img src="./assets/recent-2-dark.svg" alt="Overglass. Control rooted LG webOS TVs, build JSON overlays, and install bundled TV apps from a web UI. Created 2026-11-02. Python. 0 stars." width="100%">
+  <img src="./assets/recent-2-dark.svg" alt="OpenInstaLink. Created 2026-11-02. Rust. 0 stars." width="100%">
 </picture></a>
-<a href="https://github.com/Osyna/CPMAC-Plugins"><picture>
+<a href="https://github.com/Osyna/Overglass"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/recent-3-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="./assets/recent-3-mobile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/recent-3-light.svg">
-  <img src="./assets/recent-3-dark.svg" alt="CPMAC-Plugins. Created 2026-11-01. Go. 0 stars." width="100%">
+  <img src="./assets/recent-3-dark.svg" alt="Overglass. Control rooted LG webOS TVs, build JSON overlays, and install bundled TV apps from a web UI. Created 2026-11-02. Python. 0 stars." width="100%">
 </picture></a>
-<a href="https://github.com/Osyna/Screnerrr"><picture>
+<a href="https://github.com/Osyna/CPMAC-Plugins"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/recent-4-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="./assets/recent-4-mobile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/recent-4-light.svg">
-  <img src="./assets/recent-4-dark.svg" alt="Screnerrr. Native Wayland screenshot annotation with on-device smart shapes Created 2026-11-01. Rust. 0 stars." width="100%">
+  <img src="./assets/recent-4-dark.svg" alt="CPMAC-Plugins. Created 2026-11-01. Go. 0 stars." width="100%">
 </picture></a>
 </p>
 <!-- latest-projects:end -->
